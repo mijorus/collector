@@ -26,4 +26,4 @@ configure_file(
   install_mode: 'r-xr--r--'
 )
 
-install_subdir('.', install_dir: moduledir, exclude_files: ['collector.in'])
+install_subdir('.', install_dir: moduledir, exclude_files: ['collector.in', 'meson.build', 'collector.gresource.xml'])
